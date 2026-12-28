@@ -44,6 +44,9 @@ const posts = (await getCollection('blog')).sort(
 
   .matched-radius__inner {
     border-radius: var(--matched-radius-inner-size);
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
   }
 
   ul {
