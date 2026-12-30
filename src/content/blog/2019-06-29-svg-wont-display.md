@@ -2,8 +2,8 @@
 title: Quick troubleshooting handles for SVGs not displaying
 pubDate: 2019.07.06
 blogImagePath: "../media/svg-code.jpg"
-blog-image-credit: "Photo by Florian Olivo on Unsplash"
-blog-image-alt: "code on screen"
+blogImageCredit: "Photo by Florian Olivo on Unsplash"
+blogImageAlt: "code on screen"
 post_lg: en
 cld-img-url: "/v1588504270/webdizz/svg-code.jpg"
 ---
