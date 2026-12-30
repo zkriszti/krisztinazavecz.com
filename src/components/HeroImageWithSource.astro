@@ -1,0 +1,14 @@
+---
+import Image from 'astro/components/Image.astro';
+
+const {
+  heroImageSrc,
+  blogImageAlt,
+  blogImageCredit,
+} = Astro.props;
+
+---
+<div class="hero-image">
+  {heroImageSrc && <Image src={heroImageSrc} alt={blogImageAlt} width="720" height="360" />}
+  {blogImageCredit && <figcaption>{blogImageCredit}</figcaption>}
+</div>

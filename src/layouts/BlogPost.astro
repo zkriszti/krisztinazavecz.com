@@ -3,17 +3,16 @@ import type { CollectionEntry } from 'astro:content';
 import FormattedDate from '../components/FormattedDate.astro';
 import Image from 'astro/components/Image.astro';
 import Layout from './Layout.astro';
+import HeroImageWithSource from '../components/HeroImageWithSource.astro';
 
 type Props = CollectionEntry<'blog'>['data'];
 
-const { title, pubDate, updatedDate, blogImagePath: heroImage } = Astro.props;
+const { title, pubDate, updatedDate, blogImagePath: heroImage, blogImageCredit, blogImageAlt } = Astro.props;
 ---
 
 <Layout pageTitle={title} pageDescription={`Blog by Krisztina Závecz | ${title}`} withoutHeading>
 	<article>
-		<div class="hero-image">
-			{heroImage && <Image src={heroImage} alt="" width="720" height="360" />}
-		</div>
+		<HeroImageWithSource heroImageSrc={heroImage} blogImageCredit={blogImageCredit} blogImageAlt={blogImageAlt} />
 		<div class="prose">
 			<div class="title">
 				<div class="date">
